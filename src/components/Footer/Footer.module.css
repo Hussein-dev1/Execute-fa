@@ -1,0 +1,36 @@
+.footercont{
+    background-color: black;
+    padding: 3rem 1rem;
+}
+
+
+.container{
+    max-width: 1240px;
+    margin: auto;
+    text-align: center;
+}
+
+.nav{
+    display: flex;
+    justify-content: center;
+}
+
+.navItem{
+    padding: 1rem ;
+}
+.navItem a{
+    color: aliceblue;
+}
+
+.navItem a:hover {
+    padding-bottom: 12px;
+    border-bottom: 3px solid var(--secondary-color);
+}
+.bottom {
+    text-align: center;
+    padding-top: 3rem;
+}
+.bottom p{
+    margin-top: 1rem;
+    color: aliceblue;
+}

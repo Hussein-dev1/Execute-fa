@@ -1,0 +1,56 @@
+.container{
+    max-width: 1240px;
+    margin: 4rem auto;
+    padding: 4rem 1rem;
+}
+.DemoContent{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 15px;
+}
+
+.DemoText p:nth-child(1){
+    font-size: 1.8rem;
+    font-style: italic;
+}
+
+.DemoText p:nth-child(2){
+    font-size: 3rem;
+    font-weight: 600;
+    margin: .5rem 0;
+}
+
+
+.DemoText p:nth-child(3){
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+.button{
+    padding: 17px 28px;
+    font-size: 1.2rem;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    background-color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+@media screen and (max-width:940px) {
+    .container{
+        max-width: 100%;
+        margin: 2rem auto;
+        padding: 2rem 1rem;
+    }
+    .DemoContent{
+       flex-direction: column;
+        }
+        
+        .DemoContent iframe {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+        }
+}
